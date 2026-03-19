@@ -1,20 +1,10 @@
 # OverTrack iOS
 
-Overland international travel route planner — React Native (Expo) app for iOS.
+Overland international travel route planner, React Native (Expo) app for iOS.
 
 Mirrors the OverTrack web app with a native iOS experience: full-screen map, animated route polylines, expandable legs, itinerary builder, and transport operator directory.
 
----
 
-## Design
-
-MIT Media Lab aesthetic: black background, white text, magenta (#FF0066) accents. Inter font family. Sharp corners (no border-radius). Flat, no shadows.
-
-Transport type colors:
-- Train: `#2563EB`
-- Bus: `#16A34A`
-- Ferry: `#EA580C`
-- Cruise: `#7C3AED`
 
 ---
 
